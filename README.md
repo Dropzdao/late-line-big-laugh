@@ -1,5 +1,9 @@
 # Late Line, Big Laugh
 
+[![make.fun](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Dropzdao/late-line-big-laugh/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Dropzdao/late-line-big-laugh/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+
 Entry for the make.fun bounty [Late Line, Big Laugh](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d).
 
 Submitted as @dzaoexpander.
